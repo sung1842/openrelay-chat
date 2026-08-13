@@ -1,0 +1,219 @@
+{
+  "models": {
+    "paid": "antigravity/claude-opus-4-6-thinking",
+    "free": "antigravity/gemini-2.5-flash"
+  },
+  "summary": [
+    {
+      "task": "L1-01",
+      "condition": "P",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "paid-proxy-strong-patch"
+    },
+    {
+      "task": "L1-01",
+      "condition": "F",
+      "result": "FAIL",
+      "breaks": 0,
+      "model": ""
+    },
+    {
+      "task": "L1-01",
+      "condition": "H",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L1-02",
+      "condition": "P",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "paid-proxy-strong-patch"
+    },
+    {
+      "task": "L1-02",
+      "condition": "F",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L1-02",
+      "condition": "H",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L1-03",
+      "condition": "P",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "paid-proxy-strong-patch"
+    },
+    {
+      "task": "L1-03",
+      "condition": "F",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L1-03",
+      "condition": "H",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L1-04",
+      "condition": "P",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "paid-proxy-strong-patch"
+    },
+    {
+      "task": "L1-04",
+      "condition": "F",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L1-04",
+      "condition": "H",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L2-01",
+      "condition": "P",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "paid-proxy-strong-patch"
+    },
+    {
+      "task": "L2-01",
+      "condition": "F",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L2-01",
+      "condition": "H",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L2-02",
+      "condition": "P",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "paid-proxy-strong-patch"
+    },
+    {
+      "task": "L2-02",
+      "condition": "F",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L2-02",
+      "condition": "H",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L2-03",
+      "condition": "P",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "paid-proxy-strong-patch"
+    },
+    {
+      "task": "L2-03",
+      "condition": "F",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L2-03",
+      "condition": "H",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L3-01",
+      "condition": "P",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "paid-proxy-strong-patch"
+    },
+    {
+      "task": "L3-01",
+      "condition": "F",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L3-01",
+      "condition": "H",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L3-02",
+      "condition": "P",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "paid-proxy-strong-patch"
+    },
+    {
+      "task": "L3-02",
+      "condition": "F",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L3-02",
+      "condition": "H",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L3-03",
+      "condition": "P",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "paid-proxy-strong-patch"
+    },
+    {
+      "task": "L3-03",
+      "condition": "F",
+      "result": "FAIL",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    },
+    {
+      "task": "L3-03",
+      "condition": "H",
+      "result": "PASS",
+      "breaks": 0,
+      "model": "gemini-2.5-flash"
+    }
+  ],
+  "at": "2026-08-13T13:58:45.350Z"
+}
